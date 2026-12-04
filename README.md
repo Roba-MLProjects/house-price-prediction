@@ -22,14 +22,14 @@ python student_grade_prediction.py
 
 Model Evaluation (80/20 Train-Test Split)
 
-Model                        R²                 RMSE
 
-Linear Regression            0.7241          2.3784
-Ridge Regression             0.7291          2.3571
-Decision Tree (max_depth=4)  0.6961          2.4962
+| Model | R² | RMSE |
+| :--- | :---: | :---: |
+| Linear Regression | 0.7241 | 2.3784 |
+| Ridge Regression | 0.7291 | 2.3571 |
+| Decision Tree (max_depth=4) | 0.6961 | 2.4962 |
+
 Output
 Prints test-set R² and RMSE for each model.
 
 Saves actual_vs_predicted.png comparing actual vs. predicted G3 scores.
-
-R
